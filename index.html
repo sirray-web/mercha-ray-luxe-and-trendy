@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation - Ray Luxe & trendy</title>
+    
+    <script src="https://apis.google.com/js/platform.js?onload=renderOptIn" async defer></script>
+    <script>
+      window.renderOptIn = function() {
+        window.gapi.load('surveyoptin', function() {
+          window.gapi.surveyoptin.render(
+            {
+              // REQUIRED FIELDS:
+              "merchant_id":5721852845,
+              "order_id": "ORDER_12345",
+              "email": "Abrahamraymond1974@gmai.com",
+              "delivery_country": "NG",
+              "estimated_delivery_date": "2026-02-23"
+            }
+          );
+        });
+      }
+    </script>
+</head>
+<body>
+    <div style="text-align: center; margin-top: 50px; font-family: Arial, sans-serif;">
+        <h1>Thank You for Your Order!</h1>
+        <p>Your order has been confirmed.</p>
+        <p>A Google Customer Review prompt should appear shortly.</p>
+    </div>
+</body>
+</html>
+// OPTIONAL FIELDS
+          "products": [{"gtin":"GTIN1"}, {"gtin":"GTIN2"}]
+        });
+    });
+  }
+</script>
